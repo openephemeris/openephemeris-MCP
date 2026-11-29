@@ -12,6 +12,10 @@ Version numbering follows [Semantic Versioning](https://semver.org/).
 ### Added
 - **`sky_eclipse` shows the path of totality on a map.** For a total or annular solar eclipse the result carries the path across the Earth (its centre line with times, and its northern and southern edges) and how far the place is from it, and the eclipse widget draws it on a world map with the place marked. The path agrees with NASA's published paths to about 1 km.
 
+### Changed
+- **Out of credits in ChatGPT and Codex: the account card comes first.** The refusal now asks the assistant to open the account card, which shows the balance and a button to the credit options, and still carries the link as text.
+- **The account card in Claude and other hosts links straight to the credit options when the balance is out or low**, with no sign-in, instead of the general pricing page.
+
 ### Fixed
 - **Eclipse coverage was about half the true figure.** "Sun covered" for a partial solar eclipse used a formula that counted half the overlap: Denver on 2024-04-08 read 32% where it was 65%. It now uses the Moon's and Sun's real apparent sizes.
 
