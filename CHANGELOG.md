@@ -9,6 +9,8 @@ Version numbering follows [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [4.36.0] — 2026-11-30
+
 ### Added
 - **`sky_eclipse` shows the path of totality on a map.** For a total or annular solar eclipse the result carries the path across the Earth (its centre line with times, and its northern and southern edges) and how far the place is from it, and the eclipse widget draws it on a world map with the place marked. The path agrees with NASA's published paths to about 1 km.
 
