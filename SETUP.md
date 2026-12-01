@@ -97,7 +97,7 @@ X-API-Key: YOUR_API_KEY
 
 Get a key from [openephemeris.com/dashboard](https://openephemeris.com/dashboard) → API Keys tab.
 
-> 💡 This is the MCP 2025-11-25 Streamable HTTP spec — supported by Claude Web, ChatGPT, and modern agents.
+> 💡 This endpoint speaks MCP 2026-07-28 and the 2025-11-25 Streamable HTTP spec — supported by Claude Web, ChatGPT, and modern agents.
 > The legacy SSE endpoint was retired in 3.20.0 — all clients should use Streamable HTTP at `/mcp`.
 
 ---

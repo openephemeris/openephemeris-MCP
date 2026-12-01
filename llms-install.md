@@ -12,7 +12,7 @@ to create a key. The free Explorer tier includes 150 credits and needs no card. 
 
 ## 2. Add the server (recommended: local stdio via npx)
 
-Requires Node.js 18 or newer (`node -v`). No clone or build step is needed.
+Requires Node.js 20 or newer (`node -v`). No clone or build step is needed.
 
 Add this to `cline_mcp_settings.json`, replacing the placeholder with the user's key:
 

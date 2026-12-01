@@ -61,12 +61,12 @@ Ask Claude to use the `ephemeris_moon_phase` tool with `datetime` set to right n
 
 ### Generic Proxy
 
-For everything else (140+ endpoints), use the generic proxy tools with `method` + `path`:
+For everything else (140+ endpoints), use the generic proxy tools with a `path` (each tool is fixed to its HTTP method):
 
 | Tool | Purpose |
 |------|---------|
 | `dev_read_api` | GET any allowlisted endpoint (43 currently on the public proxy) |
-| `dev_write_api` | POST/PUT/PATCH/DELETE any allowlisted endpoint (87 currently) |
+| `dev_write_api` | POST any allowlisted endpoint (87 currently) |
 | `find_calculation` | Search the operations reachable via the two tools above: path, inputs, example, credit cost |
 
 ## Tiers
