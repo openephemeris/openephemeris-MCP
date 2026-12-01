@@ -11,10 +11,10 @@ Version numbering follows [Semantic Versioning](https://semver.org/).
 
 ## [5.0.0] — 2026-12-01
 
-**Upgrading from 4.x.** The hosted connector needs nothing from you: 2025-era clients keep working as before. Running the npm package needs Node.js 20 or newer. A prompt or script that passed `method` to `dev_read_api` or `dev_write_api` should drop it and call the tool for that method.
+**Upgrading from 4.x.** The hosted connector needs nothing from you: clients on MCP 2025-11-25 and earlier keep working as before. Running the npm package needs Node.js 20 or newer. A prompt or script that passed `method` to `dev_read_api` or `dev_write_api` should drop it and call the tool for that method.
 
 ### Added
-- **MCP 2026-07-28 support, on the same URLs.** `https://mcp.openephemeris.com/mcp` and `/sky`, and the npm package over stdio, now serve clients on the 2026-07-28 revision (one self-contained request at a time, no session) as well as 2025-era clients, which keep working exactly as before.
+- **MCP 2026-07-28 support, on the same URLs.** `https://mcp.openephemeris.com/mcp` and `/sky`, and the npm package over stdio, now serve clients on the 2026-07-28 revision (one self-contained request at a time, no session) as well as clients on 2025-11-25 and earlier revisions, which keep working exactly as before.
 - **Sign-in without registering.** A client can now use its own client metadata URL as its client ID (Client ID Metadata Documents). The consent page fetches that document and only sends the user back to a redirect address it lists. Dynamic client registration still works.
 - **Tool, prompt and resource lists carry a cache lifetime** (one hour, private to the client) on the 2026-07-28 revision, and the tool list comes back in the same order every time.
 
