@@ -15,7 +15,7 @@ Model Context Protocol server for Open Ephemeris — typed astrology tools power
 
 ![The catalog: 90 bodies and 124 fixed stars — asteroids, trans-Neptunians, Uranian points, computed in one engine](https://raw.githubusercontent.com/openephemeris/openephemeris-MCP/main/assets/catalog-90-bodies.png)
 
-**Hosted endpoint:** `https://mcp.openephemeris.com/mcp` (Streamable HTTP, MCP 2025-11-25 spec)
+**Hosted endpoint:** `https://mcp.openephemeris.com/mcp` (Streamable HTTP, MCP 2026-07-28 and 2025-11-25)
 
 ## Quick Start
 
@@ -120,7 +120,7 @@ Cursor deeplink payload:
 
 ### Remote-only clients (Claude Web, ChatGPT, etc.)
 
-The server is hosted at `https://mcp.openephemeris.com/mcp` with full Streamable HTTP support (MCP 2025-11-25 spec). Remote-only clients can connect directly — no bridge/proxy required:
+The server is hosted at `https://mcp.openephemeris.com/mcp` with full Streamable HTTP support (MCP 2026-07-28, and 2025-11-25 for older clients). Remote-only clients can connect directly — no bridge/proxy required:
 
 - **Claude Web**: Add `https://mcp.openephemeris.com/mcp` as a custom connector URL — leave OAuth Client ID and Secret **blank**. The server uses OAuth 2.1 + PKCE (Dynamic Client Registration), so Claude handles authentication via a browser popup automatically.
 - **ChatGPT**: Open Ephemeris is an approved app in the ChatGPT app directory. Open
@@ -235,7 +235,7 @@ Two things worth knowing. The chart wheel and bi-wheel accept a click on an aspe
 ## Tooling Model
 
 - Typed tools are preferred for common workflows (natal, transits, moon phase, eclipse, synastry, relocation, electional, Human Design).
-- Generic tools: `find_calculation` searches the allowlisted operations by plain words and returns the path, inputs, an example and the credit cost (`dev_list_allowed` lists them all, outside core); `dev_read_api` invokes allowlisted **GET** (read) operations and `dev_write_api` invokes allowlisted **POST/PUT/PATCH/DELETE** (write/compute) operations, each by `method + path`. Read and write are kept as separate tools so a safe read surface never shares a tool with state-changing writes.
+- Generic tools: `find_calculation` searches the allowlisted operations by plain words and returns the path, inputs, an example and the credit cost (`dev_list_allowed` lists them all, outside core); `dev_read_api` sends allowlisted **GET** (read) operations and `dev_write_api` sends allowlisted **POST** (compute) operations, each by `path`. Each tool is fixed to its one method and takes no `method` argument, so a safe read surface never shares a tool with compute calls.
 - Security model: default-deny with explicit allowlist in `config/dev-allowlist.json`.
 - Deny prefixes block sensitive route families (`/auth`, `/billing`, `/admin`, etc.).
 
@@ -243,10 +243,9 @@ Two things worth knowing. The chart wheel and bi-wheel accept a click on an aspe
 
 | Parameter | Type | Required | Description |
 |---|---|---|---|
-| `method` | `dev_read_api`: `GET` · `dev_write_api`: `POST\|PUT\|PATCH\|DELETE` | No | HTTP method (defaults to the tool's natural method) |
 | `path` | `string` | Yes | Absolute API path, e.g. `/ephemeris/natal-chart` |
 | `query` | `object` | No | Query parameters |
-| `body` | `object` | No | JSON body for non-GET requests |
+| `body` | `object` | No | JSON body (`dev_write_api`) |
 | `preset` | `full\|simple` | No | Convenience mapping to `query.preset` |
 | `format` | `json\|llm\|llm_v2` | No | Convenience mapping to `query.format` (`llm_v2` normalizes to `llm`) |
 | `output_mode` | `full\|simple\|llm\|llm_v2` | No | Legacy compatibility field |
@@ -360,7 +359,7 @@ The server source is maintained in a private monorepo; this repository holds the
 │                    MCP Clients                          │
 │  Codex · Gemini   · Claude Web · ChatGPT · Remote apps  │
 └──────────────────┬──────────────────────────────────────┘
-                   │ Streamable HTTP (MCP 2025-11-25)
+                   │ Streamable HTTP (MCP 2026-07-28 + 2025-11-25)
                    │ https://mcp.openephemeris.com/mcp
                    │
 ┌─────────────────────────────────────────────────────────┐
