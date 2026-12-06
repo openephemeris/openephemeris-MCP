@@ -9,6 +9,9 @@ Version numbering follows [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+### Added
+- **A heads-up before credits run out (hosted connector).** When a prepaid account has 30 credits or fewer left, a tool result now ends with a short note saying how many are left and where to add more. Before this the first mention of credits was the out-of-credits message. Subscribers and unlimited plans see no note.
+
 ## [5.0.0] — 2026-12-01
 
 **Upgrading from 4.x.** The hosted connector needs nothing from you: clients on MCP 2025-11-25 and earlier keep working as before. Running the npm package needs Node.js 20 or newer. A prompt or script that passed `method` to `dev_read_api` or `dev_write_api` should drop it and call the tool for that method.
