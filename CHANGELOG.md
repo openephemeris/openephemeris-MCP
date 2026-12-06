@@ -9,7 +9,10 @@ Version numbering follows [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [5.1.0] — 2026-12-06
+
 ### Added
+- **`sky_solunar`: fishing and hunting times (Open Ephemeris Sky).** For a place and up to 31 days, the solunar major periods (Moon overhead and underfoot, two hours each), minor periods (moonrise and moonset, one hour each) and a 0-5 day rating. The rating follows John Alden Knight's 1936 solunar convention, a tradition, not a forecast. 1 credit per 7 days.
 - **A heads-up before credits run out (hosted connector).** When a prepaid account has 30 credits or fewer left, a tool result now ends with a short note saying how many are left and where to add more. Before this the first mention of credits was the out-of-credits message. Subscribers and unlimited plans see no note.
 
 ## [5.0.0] — 2026-12-01
