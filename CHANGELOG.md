@@ -9,6 +9,15 @@ Version numbering follows [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [5.2.0] — 2026-12-06
+
+### Added
+- **A solunar widget for `sky_solunar`.** In hosts that show MCP Apps, the tool now draws one row per day: the 0-5 rating as stars, the major and minor periods on a midnight-to-midnight track, and the times in the place's zone.
+
+### Fixed
+- **Time lords:** the period running now showed an empty box; it shows its sign and length again. The full-screen button no longer covers the Spirit/Fortune switch.
+- **Group timing:** each window's reasons now fold away, open for the selected window only, so the ranked list is short enough to scan.
+
 ## [5.1.0] — 2026-12-06
 
 ### Added
