@@ -9,6 +9,11 @@ Version numbering follows [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [5.3.0] — 2026-12-16
+
+### Added
+- **More techniques in ChatGPT.** ChatGPT now has typed tools for calculations it could not run before: KP charts, Varshaphal (Tajika annual chart) and Shadbala (`vedic_technique`); the Chinese lunisolar calendar, date conversion and month almanac (`chinese_calendar`); primary directions, distributions through the bounds, almuten figuris, hayz and lunar mansions (`traditional_technique`); eclipses that fall on a birth chart (`ephemeris_eclipse_natal_hits`); and when the slow planets of a birth sky line up again (`ephemeris_sky_recurrence`). ChatGPT is also shown Ashtakoota matching, BaZi compatibility, sky tonight and new-crescent visibility. Claude's default tool list is unchanged.
+
 ## [5.2.1] — 2026-12-16
 
 ### Changed
