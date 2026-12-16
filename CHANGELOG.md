@@ -9,6 +9,12 @@ Version numbering follows [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [5.2.1] — 2026-12-16
+
+### Changed
+- **Clearer message when a feature is not on the plan.** When a tool is refused because the account's plan does not include it, the message now names the feature (for example astrocartography), says what it is for, gives one link, and asks the assistant to mention it once and then offer what still works on the account.
+- **Account usage card:** the link button has a light gold accent so it is easier to spot.
+
 ## [5.2.0] — 2026-12-06
 
 ### Added
