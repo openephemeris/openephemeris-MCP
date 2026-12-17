@@ -9,6 +9,14 @@ Version numbering follows [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [5.4.0] — 2026-12-17
+
+### Changed
+- **Clearer aspect colours on every chart.** Oppositions are brick red, squares blue, trines gold and sextiles green, the same in the chart wheel, the bi-wheel and the server-drawn images. Light-theme trines and sextiles are darker, so they are easy to read on the cream background.
+- **Bi-wheel orbs match the rest of the API.** Cross-chart aspects now use the same orbs as every other chart: conjunction and opposition 10°, square and trine 8°, sextile 6°. Before, the bi-wheel used tighter ones, so it now shows a few more aspects. The Tight and Wide settings keep about the reach they had.
+- **Natal wheel "Standard" shows every aspect the API returns** (up to 10°; before, it cut conjunctions and oppositions at 8°).
+- **Human Design bodygraph and mandala** draw planet and sign symbols as shapes rather than font characters, so they look the same on every device and in PNG images.
+
 ## [5.3.0] — 2026-12-16
 
 ### Added
