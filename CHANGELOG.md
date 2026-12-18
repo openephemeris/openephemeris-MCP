@@ -9,6 +9,20 @@ Version numbering follows [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [5.6.0] — 2026-12-18
+
+### Added
+- **Aspect grid.** The chart wheel and bi-wheel have a Wheel / Grid switch. The grid shows every aspect at once (the bi-wheel's shows each person's planets against the other's). Tap a cell to open that aspect and its Interpret button.
+
+### Changed
+- **Planets are easier to tap.** The tap area now covers the whole symbol, not just its thin lines, and the chosen planet glows.
+- **A clear Interpret button.** Every widget's Interpret and Ask buttons share one bold violet style, so they stand out from the other controls.
+- **Fullscreen uses the whole panel.** On a wide screen the controls sit in a sidebar next to the chart, and the chart wheel opens its planet table below the wheel. ChatGPT, which places its message box in the middle, keeps the old layout.
+- **A better About card, on every widget.** The "i" button now opens a card on all 13 chart and sky widgets (the time lords, group timing and four sky widgets are new). It says where the numbers come from (NASA JPL DE440, under 1 arcsecond, 1550 to 2650 CE) and how to use the view. Tapping a suggested question asks it in the chat, and two links open your account and usage page and how accuracy is checked.
+
+### Removed
+- **The Normal / Large text control**, which did not work.
+
 ## [5.5.1] — 2026-12-18
 
 ### Fixed
