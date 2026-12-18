@@ -9,6 +9,13 @@ Version numbering follows [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [5.5.0] — 2026-12-18
+
+### Changed
+- **The chart wheel and bi-wheel show the same picture as the API.** Both widgets now display the wheel the API draws (`/visualization/chart-wheel`, `/visualization/bi-wheel`), so the symbols, spacing and colours match the images everywhere else. Clicking, hover details, orb settings, the node toggle, pattern highlights and Ask Claude work as before.
+- **Cost:** a new wheel costs 2 credits for the picture on top of the chart data. Redrawing the same chart (for example a theme switch) is free for 15 minutes.
+- **Bi-wheel:** the "Between / Inner / Outer" aspect buttons are gone; the wheel shows the aspects between the two charts.
+
 ## [5.4.0] — 2026-12-17
 
 ### Changed
