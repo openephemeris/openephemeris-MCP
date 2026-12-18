@@ -9,6 +9,11 @@ Version numbering follows [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [5.5.1] — 2026-12-18
+
+### Fixed
+- **Bi-wheel cost text** now matches what is charged: 4 credits for most modes, 8 for solar and lunar returns, 5 for composite and Davison (the 2-credit wheel picture was missing). The recalculate tools now say that redrawing the same chart is free.
+
 ## [5.5.0] — 2026-12-18
 
 ### Changed
