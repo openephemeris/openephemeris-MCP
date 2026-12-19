@@ -9,6 +9,11 @@ Version numbering follows [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+### Fixed
+- **The birth chart text now names your rising sign and Midheaven.** `explore_natal_chart` left both out of its written summary, so an assistant reading it could not tell you your rising sign. The day or night chart note now appears too, and is the right way round.
+- **A birth date with no time no longer gets a rising sign.** `explore_natal_chart` now draws the planets, signs and aspects with 0° Aries on the left, and leaves the Ascendant, Midheaven and houses out of the wheel, the text and the data. The chart is marked "Birth time unknown". `ephemeris_natal_chart` says so next to its numbers.
+- **"Closest aspect" now means a body you can see.** It could name two asteroids that are not on the wheel. It now picks only from the bodies shown, and skips the North–South Node opposition that every chart has.
+
 ## [5.6.0] — 2026-12-18
 
 ### Added
