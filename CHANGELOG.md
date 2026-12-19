@@ -9,10 +9,18 @@ Version numbering follows [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+### Added
+- **Composite charts have houses.** `explore_bi_wheel` with `mode=composite` shows the averaged Ascendant, Midheaven and house cusps in the house system you choose. If a birth has no time, the chart has no houses and the text says why.
+- **`midpoint_base`** on `explore_bi_wheel` (`auto`, `ascendant` or `midheaven`) matches another program's composite setting. The default, `auto`, uses whichever angle is closer together in the two charts, and the text names the one used.
+
 ### Fixed
 - **The birth chart text now names your rising sign and Midheaven.** `explore_natal_chart` left both out of its written summary, so an assistant reading it could not tell you your rising sign. The day or night chart note now appears too, and is the right way round.
 - **A birth date with no time no longer gets a rising sign.** `explore_natal_chart` now draws the planets, signs and aspects with 0° Aries on the left, and leaves the Ascendant, Midheaven and houses out of the wheel, the text and the data. The chart is marked "Birth time unknown". `ephemeris_natal_chart` says so next to its numbers.
 - **"Closest aspect" now means a body you can see.** It could name two asteroids that are not on the wheel. It now picks only from the bodies shown, and skips the North–South Node opposition that every chart has.
+- **The installed version's built-in reading prompts match the tools.** They gave some wrong options, costs and plan limits. The BaZi, Vedic and transit prompts also skipped settings needed for the sections they promised.
+- **`explore_transit_timeline` now finds the Ascendant and Midheaven.** `natal_points: ["asc", "mc"]` (also `dsc`, `desc` and `ic`) was silently ignored. Any requested point the chart does not have is now named in the result as `unresolved_points`. `ephemeris_transits` now accepts `desc` too.
+- **Transit bi-wheel houses are natal houses.** In `explore_bi_wheel` with `mode=transit`, each transiting planet's `house` was counted from the transit moment's own chart. It is now the house of the natal chart the planet is moving through.
+- **Squares, trines and sextiles are searched on both sides.** `ephemeris_transits` and `explore_transit_timeline` with an `aspect_angle` other than 0 or 180 only looked ahead of each natal point, and missed the same aspect on the other side. The credit cost is unchanged. A search with too many points for one call now names the ones it left out, in `points_not_searched`.
 
 ## [5.6.0] — 2026-12-18
 
