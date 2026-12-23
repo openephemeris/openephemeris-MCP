@@ -13,6 +13,9 @@ Version numbering follows [Semantic Versioning](https://semver.org/).
 - **Composite charts have houses.** `explore_bi_wheel` with `mode=composite` shows the averaged Ascendant, Midheaven and house cusps in the house system you choose. If a birth has no time, the chart has no houses and the text says why.
 - **`midpoint_base`** on `explore_bi_wheel` (`auto`, `ascendant` or `midheaven`) matches another program's composite setting. The default, `auto`, uses whichever angle is closer together in the two charts, and the text names the one used.
 
+### Changed
+- **The welcome guide explains credits.** `welcome_to_open_ephemeris` now tells new users once, in plain words, that they start with 150 free credits and that a birth chart with its picture uses 3.
+
 ### Fixed
 - **Out of credits in ChatGPT and Codex: later questions get the link too.** Only the first refused request was sure to come with the credit options link. A follow-up in the same chat could get a web answer and no link.
 - **Astrocartography no longer says it is missing from a plan that has it.** If `acg_hits` or `acg_power_lines` was sent `custom_bodies` on an account that cannot use them, the whole request was refused. You now get the standard lines, with a note that the custom points were left out.
