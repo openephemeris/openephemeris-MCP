@@ -14,6 +14,7 @@ Version numbering follows [Semantic Versioning](https://semver.org/).
 - **`midpoint_base`** on `explore_bi_wheel` (`auto`, `ascendant` or `midheaven`) matches another program's composite setting. The default, `auto`, uses whichever angle is closer together in the two charts, and the text names the one used.
 
 ### Fixed
+- **Out of credits in ChatGPT and Codex: later questions get the link too.** Only the first refused request was sure to come with the credit options link. A follow-up in the same chat could get a web answer and no link.
 - **Astrocartography no longer says it is missing from a plan that has it.** If `acg_hits` or `acg_power_lines` was sent `custom_bodies` on an account that cannot use them, the whole request was refused. You now get the standard lines, with a note that the custom points were left out.
 - **The birth chart text now names your rising sign and Midheaven.** `explore_natal_chart` left both out of its written summary, so an assistant reading it could not tell you your rising sign. The day or night chart note now appears too, and is the right way round.
 - **A birth date with no time no longer gets a rising sign.** `explore_natal_chart` now draws the planets, signs and aspects with 0° Aries on the left, and leaves the Ascendant, Midheaven and houses out of the wheel, the text and the data. The chart is marked "Birth time unknown". `ephemeris_natal_chart` says so next to its numbers.
