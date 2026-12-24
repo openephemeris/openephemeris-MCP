@@ -14,6 +14,7 @@ Version numbering follows [Semantic Versioning](https://semver.org/).
 - **See what changes between the two methods.** `human_design_chart` takes `compare_methods` (+1 credit).
 - **Composite charts have houses.** `explore_bi_wheel` with `mode=composite` shows the averaged Ascendant, Midheaven and house cusps in the house system you choose. If a birth has no time, the chart has no houses and the text says why.
 - **One transit search can cover several aspects.** `ephemeris_transits` takes `aspects` (any of conjunction, sextile, square, trine and opposition) for the price of one, so a week-ahead question no longer needs a paid search for each. Long searches fit fewer birth chart points, and any left out are named in the result.
+- **Look up a later eclipse from a place.** `sky_eclipse` takes `after_date`, so you can ask how long an eclipse lasts in a town you may travel to.
 - **`midpoint_base`** on `explore_bi_wheel` (`auto`, `ascendant` or `midheaven`) matches another program's composite setting. The default, `auto`, uses whichever angle is closer together in the two charts, and the text names the one used.
 
 ### Changed
@@ -23,6 +24,7 @@ Version numbering follows [Semantic Versioning](https://semver.org/).
 ### Fixed
 - **Out of credits in ChatGPT and Codex: later questions get the link too.** Only the first refused request was sure to come with the credit options link. A follow-up in the same chat could get a web answer and no link.
 - **Astrocartography no longer says it is missing from a plan that has it.** If `acg_hits` or `acg_power_lines` was sent `custom_bodies` on an account that cannot use them, the whole request was refused. You now get the standard lines, with a note that the custom points were left out.
+- **`ephemeris_next_eclipse` with a place follows `after_date`.** It was ignored, and the answer was always the next eclipse from today.
 - **The birth chart text now names your rising sign and Midheaven.** `explore_natal_chart` left both out of its written summary, so an assistant reading it could not tell you your rising sign. The day or night chart note now appears too, and is the right way round.
 - **A birth date with no time no longer gets a rising sign.** `explore_natal_chart` now draws the planets, signs and aspects with 0° Aries on the left, and leaves the Ascendant, Midheaven and houses out of the wheel, the text and the data. The chart is marked "Birth time unknown". `ephemeris_natal_chart` says so next to its numbers.
 - **The two-chart wheel reports the Ascendant and Midheaven.** `explore_bi_wheel` did not mention planets close to either person's Ascendant or Midheaven. Its written summary now lists the closest ones.
