@@ -10,10 +10,13 @@ Version numbering follows [Semantic Versioning](https://semver.org/).
 ## [Unreleased]
 
 ### Added
+- **Human Design: choose geocentric or topocentric.** The Human Design chart, bodygraph, connection, group and transit tools take `coordinate_system`. Topocentric is seen from the birthplace, so it needs the birth coordinates. The default is still geocentric. The bodygraph card names the method on screen and has a button for the other one: 1 credit the first time, free to switch back.
+- **See what changes between the two methods.** `human_design_chart` takes `compare_methods` (+1 credit).
 - **Composite charts have houses.** `explore_bi_wheel` with `mode=composite` shows the averaged Ascendant, Midheaven and house cusps in the house system you choose. If a birth has no time, the chart has no houses and the text says why.
 - **`midpoint_base`** on `explore_bi_wheel` (`auto`, `ascendant` or `midheaven`) matches another program's composite setting. The default, `auto`, uses whichever angle is closer together in the two charts, and the text names the one used.
 
 ### Changed
+- **The bodygraph card shows the right prices.** Recalculate said about 2 credits; a new chart uses 4. Changing the view says when it is free.
 - **The welcome guide explains credits.** `welcome_to_open_ephemeris` now tells new users once, in plain words, that they start with 150 free credits and that a birth chart with its picture uses 3.
 
 ### Fixed
