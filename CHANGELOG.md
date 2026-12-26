@@ -10,6 +10,7 @@ Version numbering follows [Semantic Versioning](https://semver.org/).
 ## [Unreleased]
 
 ### Added
+- **Look up the next total solar eclipse from a place.** `sky_eclipse` takes `type: "total"`, which skips partial and annular eclipses, so a question about a 2027 trip opens on August 2 and not on February's partial eclipse.
 - **Human Design: choose geocentric or topocentric.** The Human Design chart, bodygraph, connection, group and transit tools take `coordinate_system`. Topocentric is seen from the birthplace, so it needs the birth coordinates. The default is still geocentric. The bodygraph card names the method on screen and has a button for the other one: 1 credit the first time, free to switch back.
 - **See what changes between the two methods.** `human_design_chart` takes `compare_methods` (+1 credit).
 - **Composite charts have houses.** `explore_bi_wheel` with `mode=composite` shows the averaged Ascendant, Midheaven and house cusps in the house system you choose. If a birth has no time, the chart has no houses and the text says why.
@@ -22,6 +23,8 @@ Version numbering follows [Semantic Versioning](https://semver.org/).
 - **The welcome guide explains credits.** `welcome_to_open_ephemeris` now tells new users once, in plain words, that they start with 150 free credits and that a birth chart with its picture uses 3.
 
 ### Fixed
+- **The eclipse panel no longer says the Sun is "-0.3° above the horizon".** When the Sun is setting or rising at greatest eclipse, the panel says so and tells you when and where to look. Its countdown is from today, even when you asked about a later date.
+- **`sky_moon` accepts a local time with `timezone`,** as its description says. It was refused as having no zone.
 - **Out of credits in ChatGPT and Codex: later questions get the link too.** Only the first refused request was sure to come with the credit options link. A follow-up in the same chat could get a web answer and no link.
 - **Astrocartography no longer says it is missing from a plan that has it.** If `acg_hits` or `acg_power_lines` was sent `custom_bodies` on an account that cannot use them, the whole request was refused. You now get the standard lines, with a note that the custom points were left out.
 - **`ephemeris_next_eclipse` with a place follows `after_date`.** It was ignored, and the answer was always the next eclipse from today.
