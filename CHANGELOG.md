@@ -10,6 +10,7 @@ Version numbering follows [Semantic Versioning](https://semver.org/).
 ## [Unreleased]
 
 ### Added
+- **The Moon card opens from the sidebar.** ChatGPT and Claude can list it next to your chats, so it opens without asking and shows the Moon right now. It costs 3 credits each time, as before.
 - **Look up the next total solar eclipse from a place.** `sky_eclipse` takes `type: "total"`, which skips partial and annular eclipses, so a question about a 2027 trip opens on August 2 and not on February's partial eclipse.
 - **Human Design: choose geocentric or topocentric.** The Human Design chart, bodygraph, connection, group and transit tools take `coordinate_system`. Topocentric is seen from the birthplace, so it needs the birth coordinates. The default is still geocentric. The bodygraph card names the method on screen and has a button for the other one: 1 credit the first time, free to switch back.
 - **See what changes between the two methods.** `human_design_chart` takes `compare_methods` (+1 credit).
@@ -19,10 +20,14 @@ Version numbering follows [Semantic Versioning](https://semver.org/).
 - **`midpoint_base`** on `explore_bi_wheel` (`auto`, `ascendant` or `midheaven`) matches another program's composite setting. The default, `auto`, uses whichever angle is closer together in the two charts, and the text names the one used.
 
 ### Changed
+- **Charts ask to open in the larger view.** The birth chart wheel, two-chart wheel, bodygraph, transit timeline and time lords no longer start small inside the chat. The app you use has the final say.
+- **A transit search longer than your plan allows now offers the part it covers.** The answer gives the dates and the credits for that first part, and runs nothing until you agree. `explore_transit_timeline` checks this before it charges for the birth chart, as `ephemeris_transits` already did.
 - **The bodygraph card shows the right prices.** Recalculate said about 2 credits; a new chart uses 4. Changing the view says when it is free.
 - **The welcome guide explains credits.** `welcome_to_open_ephemeris` now tells new users once, in plain words, that they start with 150 free credits and that a birth chart with its picture uses 3.
 
 ### Fixed
+- **Position tables accept a local time.** `ephemeris_planet_position` ignored `timezone` when `end_datetime` was set and refused the request. If the clocks change during the table, the result says so.
+- **Position tables no longer refuse a place.** The table is still calculated from the Earth's center, and the result now says that and how much it matters for the Moon.
 - **The eclipse panel no longer says the Sun is "-0.3° above the horizon".** When the Sun is setting or rising at greatest eclipse, the panel says so and tells you when and where to look. Its countdown is from today, even when you asked about a later date.
 - **`sky_moon` accepts a local time with `timezone`,** as its description says. It was refused as having no zone.
 - **Out of credits in ChatGPT and Codex: later questions get the link too.** Only the first refused request was sure to come with the credit options link. A follow-up in the same chat could get a web answer and no link.
