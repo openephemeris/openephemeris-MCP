@@ -9,6 +9,8 @@ Version numbering follows [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [5.7.0] — 2026-12-31
+
 ### Added
 - **The Moon card opens from the sidebar.** ChatGPT and Claude can list it next to your chats, so it opens without asking and shows the Moon right now. It costs 3 credits each time, as before.
 - **Look up the next total solar eclipse from a place.** `sky_eclipse` takes `type: "total"`, which skips partial and annular eclipses, so a question about a 2027 trip opens on August 2 and not on February's partial eclipse.
