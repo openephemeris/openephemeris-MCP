@@ -9,6 +9,16 @@ Version numbering follows [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+### Added
+- **More astrocartography lines near a place, on Pro.** `acg_hits` takes `include` (any of aspects, midpoints, parans and lots), for 10 more credits each. Left out, you get planet lines and their crossings for 10 credits, as before.
+
+### Changed
+- **Uranian points cost 10 credits beside planet lines.** Name one or all eight in `bodies`, for the same price. They were free, and the tools did not mention them.
+- **`acg_hits` answers are shorter.** They no longer carry each line's map path, and list the 100 nearest lines, saying how many more there are. `include` replaces `include_aspects`, which still works.
+
+### Fixed
+- **Parans now show up near a place.** They were left out of every place check, even when asked for.
+
 ## [5.7.0] — 2026-12-31
 
 ### Added

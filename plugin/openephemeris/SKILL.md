@@ -128,7 +128,7 @@ Astrology requires exact time calculation. You must be rigorous with user time i
 | Tool | What It Does | Credits |
 |------|-------------|---------|
 | `acg_power_lines` | Planetary power lines on a world map (Pro tier+) | 10 |
-| `acg_hits` | Which lines are active at a specific location (Pro tier+) | 10 |
+| `acg_hits` | Which lines are active at a specific location, with aspects, midpoints, parans and lots on request (Pro tier+) | 10 |
 
 
 ### Beyond the Basics

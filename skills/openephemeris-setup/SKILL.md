@@ -74,9 +74,9 @@ For everything else (140+ endpoints), use the generic proxy tools with a `path` 
 | Tier | Price | Access |
 |------|-------|--------|
 | Explorer | Free (150 credits, one-time — they do not reset; top-ups from $5) | Core ephemeris, moon, transits, geocoding, synastry, composite, returns, progressions, relocation, Human Design overlays, BaZi — credits only |
-| Pro | $29/mo (75,000 credits) | Astrocartography (power lines, CCG, hits, local space), electional searches (window, aspect, angle crossings) |
+| Pro | $29/mo (75,000 credits) | Astrocartography (every line type), electional searches (window, aspect, angle crossings) |
 | Startup | $79/mo (500,000 credits) | Batch computation |
-| Scale | $199/mo (2,000,000 credits) | Advanced ACG (aspects, midpoints, crossings, declinations, parans, relational) |
+| Scale | $199/mo (2,000,000 credits) | Higher volume and rate limits, 40-year transit searches |
 | Enterprise | Custom | SLAs, dedicated support |
 
 ## Tone & Framing
@@ -91,7 +91,7 @@ When delivering any reading, follow these defaults:
 
 ## Cost Awareness
 
-Most calls cost 1–5 credits; each tool's description states its price. ACG is 10. Range searches are priced by span before compute (transit search: ≤1 year 5 up to ≤40 years 70), and a span over the plan's cap is a 400 `search_span_limit` — split it. Failed calls (any 4xx/5xx) are refunded. Tell the user before running anything over ~10 credits, and confirm before batches.
+Most calls cost 1–5 credits; each tool's description states its price. ACG is 10 per kind of line. Range searches are priced by span before compute (transit search: ≤1 year 5 up to ≤40 years 70), and a span over the plan's cap is a 400 `search_span_limit` — split it. Failed calls (any 4xx/5xx) are refunded. Tell the user before running anything over ~10 credits, and confirm before batches.
 
 ## Troubleshooting
 

@@ -9,7 +9,7 @@ updated: 2026-05-23
 
 Use this skill when someone asks where on Earth they're "luckiest" for love, career, growth, or healing — or what changes if they move. ACG maps the four angular positions (rising, culminating, setting, anti-culminating) of every planet at the moment of birth across the globe, producing planetary lines. Living near a line activates that planet's energy in the corresponding angular theme.
 
-> **Tier requirement:** Power lines, CCG, hits and local space need the **Pro** tier ($29/mo); ACG calls cost 10 credits. Aspects, midpoints, crossings, declinations, parans, hermetic lines and the relational endpoints need **Scale** ($199/mo). The combined `/acg/features` endpoint is service-tier (Ela Map only).
+> **Tier requirement:** Every line type (power lines, aspects, midpoints, crossings, declinations, parans, hermetic lines, CCG, local space and the relational endpoints) needs the **Pro** tier ($29/mo). Each kind of line costs 10 credits: a call that returns one kind is 10, and `/acg/hits` adds 10 for each extra kind you ask for (aspects, midpoints, parans, lots, or the eight Uranian points named in `bodies`). Relational parans cost 20. The combined `/acg/features` endpoint is service-tier (Ela Map only).
 
 ## Required Information
 
@@ -147,9 +147,11 @@ POST /acg/hits
 
 Body includes the subject + a list of locations. Returns which lines (and how close in km) are near each target city.
 
+Planet lines come by default. Add `options.include_aspects`, `include_midpoints` or `include_parans`, or `group: "all"` for the Hermetic lots, when the user asks for them (in the `acg_hits` tool: `include: ["aspects", "midpoints", "parans", "lots"]`).
+
 > This is the most common ACG question: "I'm considering moving to Lisbon — what lines are there?" → `/acg/hits` with Lisbon as the target.
 
-### Crossings — where two lines intersect (Scale tier)
+### Crossings — where two lines intersect
 
 ```
 POST /acg/crossings
@@ -157,7 +159,7 @@ POST /acg/crossings
 
 Returns geographic points where two planetary lines cross. Crossings concentrate the energies of both planets — extremely potent spots (often profound or intense).
 
-### Parans (Scale tier)
+### Parans
 
 ```
 POST /acg/parans
@@ -165,7 +167,7 @@ POST /acg/parans
 
 Parans are latitudes (not points) where two planets are simultaneously on the angles. A paran line affects a band of latitude around the globe — even cities far from a power line but on a paran latitude feel the combination.
 
-### Midpoints (Scale tier)
+### Midpoints
 
 ```
 POST /acg/midpoints
@@ -173,7 +175,7 @@ POST /acg/midpoints
 
 Lines for planetary midpoints (e.g. Sun/Moon midpoint line, Venus/Mars midpoint line). Used for more nuanced reading.
 
-### Declination Lines (Scale tier)
+### Declination Lines
 
 ```
 POST /acg/declination-lines
@@ -181,7 +183,7 @@ POST /acg/declination-lines
 
 Parallels of declination — alternative to ecliptic-based lines, useful for fixed-star and out-of-bounds work.
 
-### Aspects to Local Angles (Scale tier)
+### Aspects to Local Angles
 
 ```
 POST /acg/aspects

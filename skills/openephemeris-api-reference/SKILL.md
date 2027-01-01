@@ -29,16 +29,16 @@ For ANY chart endpoint that takes birth data:
 |--------|------|------|-------------|
 | POST | `/acg/power-lines` | Dev | Planet AC/MC/DC/IC lines globally |
 | POST | `/acg/hits` | Dev | Lines near a target city |
-| POST | `/acg/crossings` | Scale | Where two lines intersect |
-| POST | `/acg/parans` | Scale | Latitude bands where two planets are simultaneously angular |
-| POST | `/acg/midpoints` | Scale | Planetary midpoint lines |
-| POST | `/acg/declination-lines` | Scale | Parallels of declination |
-| POST | `/acg/aspects` | Scale | Where natal planets aspect local angles |
+| POST | `/acg/crossings` | Dev | Where two lines intersect |
+| POST | `/acg/parans` | Dev | Latitude bands where two planets are simultaneously angular |
+| POST | `/acg/midpoints` | Dev | Planetary midpoint lines |
+| POST | `/acg/declination-lines` | Dev | Parallels of declination |
+| POST | `/acg/aspects` | Dev | Where natal planets aspect local angles |
 | POST | `/acg/local-space` | Dev | Azimuthal directions from a reference city |
-| POST | `/acg/hermetic-lines` | Scale | Hermetic Lots projected as lines |
-| POST | `/acg/relational-parans` | Scale | Parans for two-person synastry |
+| POST | `/acg/hermetic-lines` | Dev | Hermetic Lots projected as lines |
+| POST | `/acg/relational-parans` | Dev | Parans for two-person synastry |
 | POST | `/acg/ccg` | Dev | Cyclocartography time-series |
-| POST | `/acg/ccg/parans` | Scale | Transit parans |
+| POST | `/acg/ccg/parans` | Dev | Transit parans |
 | POST | `/acg/heatmap/composite` | Enterprise | Composite heatmap |
 | POST | `/acg/features` | Service | Combined ACG feature collection |
 | GET | `/acg/datasets` | Free | Available ACG datasets |
@@ -272,9 +272,9 @@ Most endpoints cost 1–5 credits (`x-meridian-units` in the OpenAPI spec is the
 | Tier | Access |
 |------|--------|
 | **Explorer** (free, 150 one-time credits — no reset) | Core ephemeris, moon, transits, geocoding, synastry, composite, bi-wheel, returns, progressions, relocation, Human Design (incl. transit and connection overlays), BaZi, electional moment analysis and station tracker — credits only |
-| **Pro** ($29, 75,000 credits/mo) | Astrocartography (power-lines, CCG, hits, local-space), electional searches (find-window, aspect-search, angle-crossings) |
+| **Pro** ($29, 75,000 credits/mo) | Astrocartography (every line type, one chart or two), electional searches (find-window, aspect-search, angle-crossings) |
 | **Startup** ($79, 500,000 credits/mo) | Batch computation |
-| **Scale** ($199, 2,000,000 credits/mo) | ACG aspects/midpoints/crossings/declinations/parans/hermetic lines, relational ACG |
+| **Scale** ($199, 2,000,000 credits/mo) | Higher volume and rate limits, 40-year transit searches |
 | **Enterprise** | Custom |
 | **Service** (internal) | Heatmaps, combined `/acg/features` |
 
