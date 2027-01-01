@@ -9,10 +9,13 @@ Version numbering follows [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [5.8.0] — 2027-01-01
+
 ### Added
 - **More astrocartography lines near a place, on Pro.** `acg_hits` takes `include` (any of aspects, midpoints, parans and lots), for 10 more credits each. Left out, you get planet lines and their crossings for 10 credits, as before.
 
 ### Changed
+- **A birthplace of only "California" or "Mexico" now asks for the town.** `location_search` marks it `ambiguous` and names the state, country or island in `matchedArea`, and the chart tools stop and ask. They used to draw the chart for its largest city.
 - **Uranian points cost 10 credits beside planet lines.** Name one or all eight in `bodies`, for the same price. They were free, and the tools did not mention them.
 - **`acg_hits` answers are shorter.** They no longer carry each line's map path, and list the 100 nearest lines, saying how many more there are. `include` replaces `include_aspects`, which still works.
 
